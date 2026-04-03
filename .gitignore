@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE settings
+.idea/
+.spyproject/
+.vscode/
+
+# Outputs and generated files
+outputs/
+checkpoints/
+models/
+*.log
+*.tmp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS clutter
+.DS_Store
+Thumbs.db
