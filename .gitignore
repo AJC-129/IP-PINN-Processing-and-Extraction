@@ -14,9 +14,13 @@ __pycache__/
 .vscode/
 
 # Outputs and generated files
-outputs/
+figures/
+logs/
 checkpoints/
-models/
+model_checkpoints/
+model_comparisons/
+interim/
+raw/
 *.log
 *.tmp
 
